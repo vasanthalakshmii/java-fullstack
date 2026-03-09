@@ -1,0 +1,32 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    background-color: paleturquoise;
+}
+.nav{
+    height: 10%;
+    width: 100;
+    background-color: lightgoldenrodyellow;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 35px 55px;
+}
+.nav h1{
+    font-family: Helvetica, sans-serif;
+    font-weight: 800;
+    font-size: 35px;
+}
+.nav a{
+    text-decoration: none;
+    color:black;
+    font-family:Helvetica, sans-serif;
+    padding-left: 8px;
+    padding-right: 20px;
+    
+}
