@@ -6,12 +6,12 @@
 .container{
     height: 100vh;
     width: 100vw;
-    background-color: paleturquoise;
+    background-color: rgb(69,123,237);
 }
 .nav{
     height: 10%;
     width: 100;
-    background-color: lightgoldenrodyellow;
+    background-color: rgb(115,154,238);
     display: flex;
     align-items:center;
     justify-content: space-between;
@@ -19,7 +19,7 @@
 }
 .nav h1{
     font-family: Helvetica, sans-serif;
-    font-weight: 800;
+    font-weight: 700;
     font-size: 35px;
 }
 .nav a{
@@ -28,5 +28,48 @@
     font-family:Helvetica, sans-serif;
     padding-left: 8px;
     padding-right: 20px;
+    font-size: larger;
+
+}
+img{
+    height: 250px;
+    width: 400px;
+    border: 15px solid #DDDDDD;
+}
+.main{
+    width: 100%;
+    height: 86%;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    padding: 0px 120px;
+}
+.hero h1{
+    font-size: 70px;
+    color: white;
+}
+.hero button{
+    background-color: rgb(7, 32, 85);
+    color:aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    width:160px;
+    width:150px;
+    height:3.5rem;
+    border-radius: 15px;
+    font-size: 15px;
+    margin: 10px;
+    border:none;
+} 
+.switch{
+    display: flex;
+    align-items: center;
+    width: 5rem;
+    height: 2rem;
+    justify-content: space-evenly;
+    padding: 5px 10px;
+    border: none;
+    outline: none;
+    background-color: rgb(7, 32, 85);
+    border-radius: 20px;
     
 }
